@@ -1,0 +1,13 @@
+.container{
+    display: flex;
+    justify-content: space-between;
+    height: 200px;
+    width: 800px;
+    border: 1px solid black;
+}
+.item{
+    background-color: lightblue;
+    width: 100px;
+    height: 100px;
+    margin: 10px;
+}
